@@ -44,8 +44,5 @@ print(predicted_prices)
 ## Recorded evaluation
 In the recorded split, Ridge was selected by 5-fold CV RMSE (about $21,803). Its held-out test RMSE was about $19,480, MAE about $14,019 and R² about 0.9313. Lasso had a lower test RMSE on that split, which is why the notebook selects the final model using cross-validation rather than relying only on the test set. Results may vary if the data or code is changed.
 
-## Recording
-Add the URL to your own 5–10 minute screen-and-face project walkthrough here before submission: **[Add recording link]**.
-
 ## Important limitation
 This is an educational benchmark. Do not use the fitted model to estimate actual Indian property prices without training and validating it on representative local market data.
